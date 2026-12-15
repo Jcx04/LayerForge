@@ -1,0 +1,40 @@
+#menubar {
+  background: var(--graphite-2);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0 24px;
+}
+
+#menubar table { border-collapse: collapse; }
+
+#div1 {
+  position: relative;
+  padding: 15px 20px;
+  color: #cbd5da;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  cursor: pointer;
+  transition: color var(--ease), background var(--ease);
+}
+
+#div1::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(90deg, var(--accent), var(--lime));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+#div1:hover {
+  color: #ffffff;
+  background: rgba(20, 184, 166, 0.10);
+}
+
+#div1:hover::after { transform: scaleX(1); }

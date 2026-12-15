@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+
+<div class="page-head">
+  <h2>Shop 3D Prints</h2>
+  <p>Figurines, desk accessories and functional parts, printed to order.</p>
+</div>
+
+<div class="gallery">
+  <div class="gallery-item" *ngFor="let product of products">
+    <div class="photo">
+      <img [src]="product.imagePath" [alt]="product.title">
+    </div>
+    <div class="info">
+      <span class="tag">{{ product.material }}</span>
+      <div class="desc">{{ product.title }}</div>
+      <div class="price">{{ product.price | currency:'PHP' }}</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://googleapis.com');
+
+:root {
+  --bg: #eef1ef;
+  --surface: #ffffff;
+  --border: #d9dedb;
+  --ink: #15191c;
+  --muted: #6b7680;
+  --graphite: #14181b;
+  --graphite-2: #1d2327;
+  --accent: #14b8a6;
+  --accent-dark: #0f766e;
+  --lime: #a3e635;
+  --layers: repeating-linear-gradient(0deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 6px);
+  --layers-dark: repeating-linear-gradient(0deg, rgba(20,24,27,0.06) 0 2px, transparent 2px 6px);
+
+  --radius: 14px;
+  --ease: 0.2s ease;
+  --grid: linear-gradient(rgba(20,184,166,0.10) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(20,184,166,0.10) 1px, transparent 1px);
+
+  --font-display: 'Orbitron', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+.title { /* or h1, or whatever class/tag your title uses */
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700; /* optional: 400 (normal) to 900 (black) */
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
